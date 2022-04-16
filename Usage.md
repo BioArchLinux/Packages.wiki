@@ -2,7 +2,7 @@
 
 Add the fllowing to the `/etc/pacman.conf`
 ```
-[BioArchLinux]
+[bioarchlinux]
 Server = https://repo.bioarchlinux.org/$arch
 ```
 You can repleace the `repo.bioarchlinux` with any mirror in [mirrorlist](https://raw.githubusercontent.com/BioArchLinux/mirror/main/mirrorlist.bio)
@@ -17,7 +17,7 @@ sudo pacman -Sy && sudo pacman -S bioarchlinux-keyring
 
 Add the fllowing to the `/etc/pacman.conf`
 ```
-[BioArchLinux]
+[bioarchlinux]
 Server = https://repo.bioarchlinux.org/$arch
 ```
 You can repleace the `repo.bioarchlinux` with any mirror in [mirrorlist](https://raw.githubusercontent.com/BioArchLinux/mirror/main/mirrorlist.bio)
