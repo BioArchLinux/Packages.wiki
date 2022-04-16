@@ -1,4 +1,4 @@
-### Usage
+### [Usage](https://github.com/BioArchLinux/Packages/wiki/Usage)
 ### Join us
 * [Participation](https://github.com/BioArchLinux/Packages/wiki/Participation)
 * [Contribution to the repository](https://github.com/BioArchLinux/Packages/wiki/Contribution-to-the-repository)
