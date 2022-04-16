@@ -3,8 +3,10 @@
 Add the fllowing to the `/etc/pacman.conf`
 ```
 [BioArchLinux]
-Server = /etc/pacman.d/mirrorlist.bio
+Server = https://repo.bioarchlinux.org/$arch
 ```
+You can repleace the `repo.bioarchlinux` with any mirror in [mirrorlist](https://raw.githubusercontent.com/BioArchLinux/mirror/main/mirrorlist.bio)
+
 install GPG keyring to use bioarchlinux
 ```
 sudo pacman -Sy && sudo pacman -S bioarchlinux-keyring
@@ -18,7 +20,7 @@ Add the fllowing to the `/etc/pacman.conf`
 [BioArchLinux]
 Server = https://repo.bioarchlinux.org/$arch
 ```
-You can repleace the repo.bioarchlinux with any mirror in [mirrorlist](https://raw.githubusercontent.com/BioArchLinux/mirror/main/mirrorlist.bio)
+You can repleace the `repo.bioarchlinux` with any mirror in [mirrorlist](https://raw.githubusercontent.com/BioArchLinux/mirror/main/mirrorlist.bio)
 
 Then import GPG key
 ```
