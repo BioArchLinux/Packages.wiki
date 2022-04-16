@@ -1,4 +1,17 @@
-## Usage directly
+## Use easily
+
+Add the fllowing to the `/etc/pacman.conf`
+```
+[BioArchLinux]
+Server = /etc/pacman.d/mirrorlist.bio
+```
+install GPG keyring to use bioarchlinux
+```
+sudo pacman -Sy && sudo pacman -S bioarchlinux-keyring
+```
+
+
+## Use directly
 
 Add the fllowing to the `/etc/pacman.conf`
 ```
