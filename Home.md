@@ -1,3 +1,5 @@
+Our official wiki is [here](https://wiki.bioarchlinux.org), you can register and write bioinformatics software related items.
+
 ### [Usage](https://github.com/BioArchLinux/Packages/wiki/Usage)
 ### Join us
 * [Participation](https://github.com/BioArchLinux/Packages/wiki/Participation)
