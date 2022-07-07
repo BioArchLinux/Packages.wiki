@@ -28,3 +28,31 @@ install GPG keyring to use bioarchlinux
 ```
 sudo pacman -Sy && sudo pacman -S bioarchlinux-keyring
 ```
+
+## Make `install.packges()` call `pacman`
+First, install `r-bspm`,
+```
+# pacman -S r-bspm
+```
+and add the following line to your `~/.Rprofile` so that `pacman` will take over `install.packages`.
+```R
+bspm::enable()
+```
+Below is an example.
+```R
+r$> install.packages("cssam")
+[sudo] password for user:
+Install system packages as root...
+:: Synchronizing package databases...
+ core
+ extra
+ community
+ multilib
+ archlinuxcn
+ arch4edu
+ bioarchlinux
+:: Retrieving packages...
+ r-cssam-1.2.4-1-any
+:: Processing package changes...
+(1/1) r-cssam
+```
